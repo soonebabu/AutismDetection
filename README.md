@@ -34,6 +34,7 @@ The implemented pipeline consists of the following stages:
 
 ## Project Structure
 
+```text
 autism_detection_project/
 │
 ├── main.py
@@ -41,26 +42,26 @@ autism_detection_project/
 ├── requirements.txt
 │
 ├── data_processing/
-│ ├── image_loader.py
-│ └── landmark_extractor.py
+│   ├── image_loader.py
+│   └── landmark_extractor.py
 │
 ├── model/
-│ ├── build_model.py
-│ └── train_model.py
+│   ├── build_model.py
+│   └── train_model.py
 │
 ├── utils/
-│ ├── pca_reducer.py
-│ ├── eval_metrics.py
-│ └── plot_results.py
+│   ├── pca_reducer.py
+│   ├── eval_metrics.py
+│   └── plot_results.py
 │
 ├── config/
-│ └── settings.py
+│   └── settings.py
 │
 ├── data/
-│ ├── images/
-│ │ ├── autistic/
-│ │ └── non_autistic/
-│ └── labels.csv
+│   ├── images/
+│   │   ├── autistic/
+│   │   └── non_autistic/
+│   └── labels.csv
 │
 └── results/
 
